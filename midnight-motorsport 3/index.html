@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><link rel="icon" href="icon.svg" type="image/svg+xml"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MIDNIGHT MOTORSPORT</title><link rel="stylesheet" href="style.css"></head>
+<body><canvas id="world"></canvas><div id="shade"></div>
+<header><div class="brand"><span class="mark">M<span>M</span></span><div>MIDNIGHT <b>MOTORSPORT</b><small>COASTAL DRIVING DIVISION</small></div></div><nav id="nav"></nav></header>
+<div id="location"><i></i><div><small>REGION / 01</small><strong id="region">Neon District</strong></div></div>
+<div id="notice"></div><div id="startLights" hidden><i></i><i></i><i></i></div>
+<div id="hud"><div class="mapbox"><canvas id="map" width="220" height="170"></canvas><small> N &nbsp; / &nbsp; COASTAL REGION</small></div><div class="drive"><div id="raceinfo"></div><div class="readout"><span id="gear">1</span><strong id="speed">000</strong><small>MPH</small></div><div class="rpm"><div id="rpmfill"></div></div><div class="meters"><span>NITRO</span><div><i id="nitrofill"></i></div></div></div></div>
+<div id="controls">W A S D <span>DRIVE</span> &nbsp; SPACE <span>HAND BRAKE</span> &nbsp; SHIFT <span>NITRO</span> &nbsp; C <span>CAMERA</span> &nbsp; R <span>RESET</span></div>
+<div id="panel" hidden><div class="panel-head"><div><small id="eyebrow">MOTORSPORT</small><h1 id="title"></h1></div><button id="close">✕</button></div><div id="content"></div></div>
+<div id="loading">INITIALIZING COASTAL REGION</div><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><script type="module" src="game.js"></script></body></html>
